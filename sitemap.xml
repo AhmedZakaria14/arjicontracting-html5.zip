@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://arjicontracting.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://arjicontracting.com/</loc></url>
+  <url><loc>https://arjicontracting.com/services</loc></url>
+  <url><loc>https://arjicontracting.com/gallery</loc></url>
+  <url><loc>https://arjicontracting.com/about</loc></url>
+  <url><loc>https://arjicontracting.com/contact</loc></url>
+  <url><loc>https://arjicontracting.com/painting-services</loc></url>
 </urlset>
-
